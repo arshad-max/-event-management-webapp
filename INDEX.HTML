@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon - Event Management</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Event Horizon</h1>
+        <p>Manage and Explore Upcoming Events</p>
+    </header>
+
+    <main>
+
+        <!-- Events Section -->
+        <section class="events-section">
+            <h2>Upcoming Events</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search events..."
+            >
+
+            <div id="eventList">
+                <!-- Events will appear here -->
+            </div>
+        </section>
+
+        <!-- Add Event Form -->
+        <section class="form-section">
+            <h2>Add New Event</h2>
+
+            <form id="eventForm">
+
+                <label for="eventName">Event Name</label>
+                <input type="text" id="eventName" required>
+
+                <label for="eventDate">Event Date</label>
+                <input type="date" id="eventDate" required>
+
+                <label for="eventDescription">Event Description</label>
+                <textarea id="eventDescription" required></textarea>
+
+                <button type="submit">Add Event</button>
+
+                <p id="message"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Your Name | Event Horizon</p>
+    </footer>
+
+</body>
+</html>
